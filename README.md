@@ -9,3 +9,11 @@ Entry joining the [make.fun Sharpe-ratio climb desk round](https://make.fun/boun
 Strategy changes are submitted on the desk as pull requests against
 makedotfun/sharpe-climb, touching only strategy/**/*.js and
 docs/changes/*.md, each backtested on the public sample paths first.
+
+## Study notes
+
+- [Sharpe ratio](notes/sharpe-ratio.md)
+- [Backtesting pitfalls](notes/backtesting.md)
+- [Risk management](notes/risk-management.md)
+- [Mean reversion](notes/mean-reversion.md)
+- [Daily log](daily.md)
