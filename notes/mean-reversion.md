@@ -1,0 +1,6 @@
+# Mean Reversion Notes
+
+- Ornstein-Uhlenbeck style signals assume price deviations decay back toward a mean.
+- The half-life of reversion sets a natural holding period; trade much faster and noise dominates.
+- Mean reversion fails hard in trending regimes, so a regime filter helps.
+- Entry threshold trades off signal frequency against edge per trade.
