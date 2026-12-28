@@ -5,3 +5,6 @@
 - **Drawdown**: peak-to-trough decline in equity.
 - **Turnover**: how much of the portfolio is traded per period; high turnover eats returns via costs.
 - **Slippage**: difference between expected and actual execution price.
+- **Sortino ratio**: like Sharpe, but only downside volatility counts in the denominator.
+- **Calmar ratio**: annualised return divided by maximum drawdown.
+- **Regime**: a market period with distinct behaviour, such as trending versus range-bound.
