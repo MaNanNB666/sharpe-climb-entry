@@ -8,3 +8,4 @@
 - **Sortino ratio**: like Sharpe, but only downside volatility counts in the denominator.
 - **Calmar ratio**: annualised return divided by maximum drawdown.
 - **Regime**: a market period with distinct behaviour, such as trending versus range-bound.
+- **Information ratio**: excess return over a benchmark divided by tracking error; useful when comparing against a benchmark rather than cash.
