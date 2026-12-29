@@ -11,3 +11,8 @@
 
 - Desk round runs until 31 Dec; keeping changes small and backtested rather than chasing a last-minute jump.
 - Today focus: volatility, position sizing, and walk-forward checks before trusting any in-sample Sharpe.
+
+## 2026-12-29
+
+- Two days left in the desk round; priority is checking that no variant relies on a single lucky path.
+- Today focus: transaction costs, regime filters, and whether position size still matches current volatility.
