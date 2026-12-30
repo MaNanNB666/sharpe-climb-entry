@@ -7,3 +7,5 @@
 - Realised volatility is measured from past returns; it describes what happened, and only loosely predicts the next window.
 
 - 2026-12-30: realized volatility from hourly bars understates overnight/weekend gaps; annualizing it without a gap adjustment overstates Sharpe.
+
+- 2026-12-31: compare volatility over matched windows when ranking variants; mismatched windows can manufacture a Sharpe difference out of calendar choice alone.
