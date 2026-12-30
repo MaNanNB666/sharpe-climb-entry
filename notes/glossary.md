@@ -9,3 +9,5 @@
 - **Calmar ratio**: annualised return divided by maximum drawdown.
 - **Regime**: a market period with distinct behaviour, such as trending versus range-bound.
 - **Information ratio**: excess return over a benchmark divided by tracking error; useful when comparing against a benchmark rather than cash.
+
+- Embargo (2026-12-30): a deliberate gap between training and test periods in walk-forward validation to prevent label leakage.
