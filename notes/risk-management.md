@@ -7,3 +7,5 @@
 - Set a risk budget before entry: decide the loss that invalidates the idea, then size from that number rather than from conviction.
 
 - 2026-12-30: a kill-switch based on rolling drawdown only helps if it is tested on paths where it actually triggers; an untested stop is decoration.
+
+- 2026-12-31: size for the worst plausible week, not the average week; if a normal bad week breaks the risk budget, the position is too large.
