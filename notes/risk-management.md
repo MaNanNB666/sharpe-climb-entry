@@ -5,3 +5,5 @@
 - Correlation matters: ten correlated positions are really one big bet.
 - Max drawdown is the number that decides whether you can stick with a strategy.
 - Set a risk budget before entry: decide the loss that invalidates the idea, then size from that number rather than from conviction.
+
+- 2026-12-30: a kill-switch based on rolling drawdown only helps if it is tested on paths where it actually triggers; an untested stop is decoration.
