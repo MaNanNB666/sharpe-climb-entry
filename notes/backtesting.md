@@ -5,3 +5,5 @@
 - Survivorship bias: testing only on assets that still exist hides the losers.
 - Always keep a hold-out period the strategy has never seen.
 - Transaction costs and slippage belong inside the backtest, not as an afterthought: a high-turnover variant can look best gross and worst net.
+
+- 2026-12-30: walk-forward splits should keep a gap (embargo) between train and test when labels overlap in time, otherwise leakage flatters the Sharpe.
