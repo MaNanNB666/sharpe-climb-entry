@@ -5,3 +5,5 @@
 - Kelly-style sizing is sensitive to estimation error, so fractional sizing is the practical version.
 - Re-check sizing after volatility shifts: the same notional size is a larger bet when markets get jumpier.
 - Cap size by liquidity as well as by risk: a position you cannot exit near the modelled price is larger than it looks.
+
+- 2026-12-30: fractional Kelly (e.g. quarter-Kelly) trades a little growth for much smaller drawdowns when the edge estimate is uncertain.
