@@ -6,3 +6,5 @@
 - [ ] No parameter was tuned on the same window used to report the result.
 - [ ] Change note explains the idea in one or two sentences, without promising returns.
 - [ ] Turnover and estimated trading costs are reported next to the headline Sharpe.
+
+- [ ] 2026-12-30: confirm the submitted variant is the one documented here, with no last-minute parameter changes before the 31 Dec close.
