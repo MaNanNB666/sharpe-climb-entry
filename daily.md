@@ -21,3 +21,8 @@
 
 - One day left in the desk round (closes 31 Dec); no new variants today, only documentation and sanity checks.
 - Today focus: re-reading the notes for anything that overstates confidence in the in-sample Sharpe.
+
+## 2026-12-31
+
+- Desk round closes today; final pass is documentation only, no strategy changes on the last day.
+- Year-end focus: record what the notes actually support, and leave untested ideas for the next round instead of forcing them in.
