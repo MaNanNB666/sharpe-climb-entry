@@ -8,3 +8,5 @@
 - [ ] Turnover and estimated trading costs are reported next to the headline Sharpe.
 
 - [ ] 2026-12-30: confirm the submitted variant is the one documented here, with no last-minute parameter changes before the 31 Dec close.
+
+- [ ] 2026-12-31: final submission snapshot archived with its notes, so the submitted variant can be reproduced exactly later.
