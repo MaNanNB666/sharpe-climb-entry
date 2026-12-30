@@ -16,3 +16,8 @@
 
 - Two days left in the desk round; priority is checking that no variant relies on a single lucky path.
 - Today focus: transaction costs, regime filters, and whether position size still matches current volatility.
+
+## 2026-12-30
+
+- One day left in the desk round (closes 31 Dec); no new variants today, only documentation and sanity checks.
+- Today focus: re-reading the notes for anything that overstates confidence in the in-sample Sharpe.
