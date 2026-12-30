@@ -7,3 +7,5 @@
 - Transaction costs and slippage belong inside the backtest, not as an afterthought: a high-turnover variant can look best gross and worst net.
 
 - 2026-12-30: walk-forward splits should keep a gap (embargo) between train and test when labels overlap in time, otherwise leakage flatters the Sharpe.
+
+- 2026-12-31: report the number of variants tried alongside the best Sharpe; a winner picked from many tries needs a higher bar than a single pre-registered idea.
