@@ -26,3 +26,8 @@
 
 - Desk round closes today; final pass is documentation only, no strategy changes on the last day.
 - Year-end focus: record what the notes actually support, and leave untested ideas for the next round instead of forcing them in.
+
+## 2027-01-01
+
+- New year, same rule: no strategy change without an out-of-sample check first.
+- The desk round closed on 31 Dec; waiting on the result (due around 14 Jan) instead of tweaking after the fact.
