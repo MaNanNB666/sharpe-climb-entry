@@ -9,3 +9,5 @@
 - 2026-12-30: walk-forward splits should keep a gap (embargo) between train and test when labels overlap in time, otherwise leakage flatters the Sharpe.
 
 - 2026-12-31: report the number of variants tried alongside the best Sharpe; a winner picked from many tries needs a higher bar than a single pre-registered idea.
+
+- 2027-01-01: report the number of variants tried alongside the best Sharpe; a best-of-many number without the trial count is not comparable to a single pre-registered test.
