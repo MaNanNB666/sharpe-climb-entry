@@ -7,3 +7,5 @@
 - Cap size by liquidity as well as by risk: a position you cannot exit near the modelled price is larger than it looks.
 
 - 2026-12-30: fractional Kelly (e.g. quarter-Kelly) trades a little growth for much smaller drawdowns when the edge estimate is uncertain.
+
+- 2027-01-01: when several signals fire on correlated names, treat them as one bet for sizing purposes; counting them as independent overstates diversification.
