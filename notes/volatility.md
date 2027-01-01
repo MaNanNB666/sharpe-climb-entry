@@ -9,3 +9,5 @@
 - 2026-12-30: realized volatility from hourly bars understates overnight/weekend gaps; annualizing it without a gap adjustment overstates Sharpe.
 
 - 2026-12-31: compare volatility over matched windows when ranking variants; mismatched windows can manufacture a Sharpe difference out of calendar choice alone.
+
+- 2027-01-01: volatility clustering means yesterday's realized vol is a decent prior for today; ignoring that persistence makes risk forecasts lag regime changes.
