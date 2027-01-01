@@ -10,3 +10,5 @@
 - [ ] 2026-12-30: confirm the submitted variant is the one documented here, with no last-minute parameter changes before the 31 Dec close.
 
 - [ ] 2026-12-31: final submission snapshot archived with its notes, so the submitted variant can be reproduced exactly later.
+
+- [ ] 2027-01-01: when the desk result lands, record the official score next to the in-sample estimate before changing anything.
