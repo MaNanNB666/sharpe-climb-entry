@@ -11,3 +11,5 @@
 - **Information ratio**: excess return over a benchmark divided by tracking error; useful when comparing against a benchmark rather than cash.
 
 - Embargo (2026-12-30): a deliberate gap between training and test periods in walk-forward validation to prevent label leakage.
+
+- Deflated Sharpe ratio (2027-01-01): a Sharpe adjusted for multiple testing, non-normality and sample length, used to judge whether a backtest result is likely skill or selection bias.
