@@ -9,3 +9,5 @@
 - 2026-12-30: fractional Kelly (e.g. quarter-Kelly) trades a little growth for much smaller drawdowns when the edge estimate is uncertain.
 
 - 2027-01-01: when several signals fire on correlated names, treat them as one bet for sizing purposes; counting them as independent overstates diversification.
+
+- 2027-01-02: fractional Kelly (e.g. half-Kelly) trades a little growth for much shallower drawdowns; full Kelly assumes the edge estimate is exact, which it never is.
