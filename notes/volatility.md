@@ -11,3 +11,5 @@
 - 2026-12-31: compare volatility over matched windows when ranking variants; mismatched windows can manufacture a Sharpe difference out of calendar choice alone.
 
 - 2027-01-01: volatility clustering means yesterday's realized vol is a decent prior for today; ignoring that persistence makes risk forecasts lag regime changes.
+
+- 2027-01-02: implied vol usually trades above realized vol (the variance risk premium); selling that spread earns carry but loses abruptly when regimes break.
