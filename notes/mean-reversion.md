@@ -9,3 +9,5 @@
 - 2026-12-30: OU half-life estimates are noisy on short samples; cap position holding time instead of trusting the point estimate.
 
 - 2027-01-01: mean reversion needs a reason the price should come back (inventory, hedging flow, a peg); a stretched z-score alone is not a thesis.
+
+- 2027-01-02: half-life estimates from an AR(1) fit are unstable in short samples; cap holding periods by a hard time stop instead of trusting the fitted half-life alone.
