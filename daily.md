@@ -31,3 +31,8 @@
 
 - New year, same rule: no strategy change without an out-of-sample check first.
 - The desk round closed on 31 Dec; waiting on the result (due around 14 Jan) instead of tweaking after the fact.
+
+## 2027-01-02
+
+- Weekend check: no parameter changes while the desk result is still pending; notes only.
+- Reviewing what the entry actually assumed versus what the market did after submission, so the post-mortem starts from the original thesis.
