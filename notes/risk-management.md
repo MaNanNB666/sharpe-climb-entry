@@ -11,3 +11,5 @@
 - 2026-12-31: size for the worst plausible week, not the average week; if a normal bad week breaks the risk budget, the position is too large.
 
 - 2027-01-01: size limits should be set from the worst plausible loss per position, not from average volatility, so a single gap cannot dominate the book.
+
+- 2027-01-02: a stop-loss is only as good as the liquidity at the stop level; in thin books, assume slippage past the stop when sizing.
